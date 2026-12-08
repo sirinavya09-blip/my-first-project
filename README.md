@@ -23,4 +23,4 @@ I am learning programming and web development.
 - Prepare for internships and placements.
 
 ## Contact
-LinkedIn: Paste your LinkedIn profile link here.
+LinkedIn: https://www.linkedin.com/in/navya-sri-8436ba392
